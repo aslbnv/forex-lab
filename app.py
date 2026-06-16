@@ -8,7 +8,7 @@ st.set_page_config(
     initial_sidebar_state="expanded"
 )
 
-home_page = st.Page("pages/0_Home.py", title="Главная", icon="🏠", default=True)
+home_page = st.Page("pages/0_home.py", title="Главная", icon="🏠", default=True)
 data_selection_page = st.Page("pages/1_data_selection.py", title="Выбор временного ряда", icon="🗂️")
 stationarity_page = st.Page("pages/2_stationarity_test.py", title="Тест на стационарность", icon="📊")
 transformation_page = st.Page("pages/3_transformation.py", title="Трансформация ряда", icon="🔄")
